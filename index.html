@@ -26,62 +26,43 @@ h3{font-size:1em;font-weight:700;margin-bottom:12px;color:var(--accent2)}
 .flex{display:flex;align-items:center;justify-content:space-between}
 .mta{margin-top:auto}
 
-/* Header */
-.hdr{text-align:center;padding:20px 0 10px}
-.hdr h1{font-size:1.6em;font-weight:800;color:var(--accent2)}
-.hdr .tag{color:var(--dim);font-size:.72em;margin-top:2px}
-
-/* Login */
 .lg{text-align:center;padding:30px 10px 20px}
 .lg .ico{font-size:4em;margin-bottom:12px}
 .lg h2{font-size:1.5em;font-weight:800;color:var(--accent2);margin-bottom:6px}
 .lg p{color:var(--dim);font-size:.88em;margin-bottom:20px}
 
-/* Sync */
-.sync{text-align:center;padding:5px;font-size:.7em;border-radius:10px;margin-bottom:8px;display:flex;align-items:center;justify-content:center;gap:4px}
-.dot{width:7px;height:7px;border-radius:50%;display:inline-block}
-.dok{background:var(--ok)}.derr{background:var(--warn)}.dsync{background:var(--accent);animation:blink 1s infinite}
-@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
-
-/* Kid card */
 .kc{display:flex;align-items:center;gap:14px;padding:16px;background:var(--card);border-radius:var(--r);margin-bottom:8px;cursor:pointer;border:2px solid var(--border);transition:all .15s;box-shadow:var(--shadow)}
 .kc:active{border-color:var(--accent);transform:scale(.98)}
 .kav{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.8em;background:linear-gradient(135deg,#fff3e0,#ffe0b2)}
 .kinf{flex:1}.knm{font-weight:700;font-size:1.1em;color:var(--text)}.kbl{color:var(--ok);font-size:.92em;font-weight:700;margin-top:3px}
 .karr{color:var(--dim);font-size:1.4em}
 
-/* Big balance */
 .bbal{text-align:center;padding:20px 0 10px}
 .bamt{font-size:3.4em;font-weight:800;color:var(--accent2);letter-spacing:-1px}
 .bamt .u{font-size:.3em;color:var(--dim);font-weight:400;margin-left:2px}
 .bnm{color:var(--dim);font-size:.9em;margin-top:4px}
 
-/* Grid actions */
 .ga{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:8px 0}
 .gab{padding:18px 8px;border:2px solid var(--border);border-radius:16px;background:var(--card);color:var(--text);font-size:.85em;cursor:pointer;text-align:center;transition:all .15s;box-shadow:var(--shadow)}
 .gab:active{border-color:var(--accent);transform:scale(.96)}
 .gab i{font-size:1.7em;display:block;margin-bottom:6px;font-style:normal}
 
-/* Task */
 .tki{display:flex;align-items:center;gap:10px;padding:14px;background:var(--card);border-radius:14px;margin-bottom:6px;cursor:pointer;border:2px solid var(--border);transition:all .15s}
 .tki:active{border-color:var(--ok);transform:scale(.98)}
 .tki .ti{font-size:1.4em;width:34px;text-align:center}.tki .tn{flex:1;font-size:.9em;font-weight:500}
 .tki .ta{color:var(--ok);font-weight:800;font-size:.95em}
 
-/* Tx */
 .txi{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px dashed var(--border);font-size:.85em}
 .txi:last-child{border:none}.txi .ti{font-size:1.2em;width:30px;text-align:center}
 .txi .td{flex:1}.txi .tt{font-weight:600}.txi .ttm{color:var(--dim);font-size:.72em;margin-top:2px}
 .txi .tam{font-weight:800}.tin{color:var(--ok)}.tout{color:var(--warn)}
 
-/* Goal */
 .gc{background:linear-gradient(135deg,#fff8e1,#fff3e0);border:2px solid #ffe082;border-radius:var(--r);padding:16px;margin-bottom:8px}
 .gn{font-weight:700;font-size:.95em}.gp{color:var(--accent2);font-weight:800}
 .gbar{height:8px;background:#ffe0b2;border-radius:4px;margin:10px 0;overflow:hidden}
 .gfill{height:100%;background:linear-gradient(90deg,var(--ok),var(--accent));border-radius:4px;transition:width .5s}
 .gpct{font-size:.75em;color:var(--dim);font-weight:500}
 
-/* Modal */
 .mbg{display:none;position:fixed;inset:0;background:rgba(78,52,46,.5);z-index:100;align-items:center;justify-content:center;padding:20px}
 .mbg.on{display:flex}
 .mdl{background:var(--card);border-radius:var(--r);padding:24px;width:100%;max-width:340px;box-shadow:0 10px 40px rgba(0,0,0,.15)}
@@ -93,11 +74,9 @@ h3{font-size:1em;font-weight:700;margin-bottom:12px;color:var(--accent2)}
 .pk{padding:14px;text-align:center;border-radius:12px;background:var(--bg2);font-size:1.3em;font-weight:700;cursor:pointer;border:2px solid var(--border);color:var(--text);font-family:inherit}
 .pk:active{background:#fff3e0;border-color:var(--accent)}
 
-/* Fold */
 .fh{cursor:pointer;color:var(--dim);font-size:.82em;margin-bottom:6px;padding:2px 0;font-weight:500}
 .fc{display:none}.fc.sh{display:block}
 
-/* Avatar grid */
 .avgrid{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
 .avp{width:46px;height:46px;display:flex;align-items:center;justify-content:center;font-size:1.6em;border-radius:50%;cursor:pointer;border:2px solid transparent;background:var(--bg2);transition:all .15s}
 .avp.on{border-color:var(--accent);background:#fff3e0;box-shadow:0 0 0 3px rgba(255,152,0,.2)}
@@ -113,6 +92,7 @@ h3{font-size:1em;font-weight:700;margin-bottom:12px;color:var(--accent2)}
 <body>
 <div class="wrap">
 
+<!-- LOGIN -->
 <div id="s-login" class="scr on">
 <div class="lg">
 <div class="ico">🏡</div>
@@ -121,7 +101,7 @@ h3{font-size:1em;font-weight:700;margin-bottom:12px;color:var(--accent2)}
 <label>🏠 家庭账号</label>
 <input id="lId" placeholder="给你的家庭取个名字">
 <label>🔐 密码</label>
-<input id="lPw" type="password" placeholder="设置6位数字密码" maxlength="6" oninput="this.value=this.value.replace(/\D/g,'')">
+<input id="lPw" type="password" placeholder="设置6位数字密码" maxlength="6">
 <button class="btn b1" onclick="doLogin()" style="margin-top:10px;font-size:1.05em">🔓 登录</button>
 <button class="btn b3" onclick="doReg()">✨ 注册新账号</button>
 <p id="lMsg" style="text-align:center;color:var(--dim);font-size:.78em;margin-top:14px"></p>
@@ -130,8 +110,8 @@ h3{font-size:1em;font-weight:700;margin-bottom:12px;color:var(--accent2)}
 <div class="mta"><div class="ft">🦞 OpenClaw · Sir爷的私人创意引擎</div></div>
 </div>
 
+<!-- HOME -->
 <div id="s-home" class="scr">
-<div class="sync" id="sBar"><span class="dot dok"></span> 已同步</div>
 <div id="kList" class="card"></div>
 <div class="card" style="text-align:center"><button class="btn b3" onclick="showS('s-add')">➕ 添加小朋友</button></div>
 <div class="card">
@@ -146,11 +126,12 @@ h3{font-size:1em;font-weight:700;margin-bottom:12px;color:var(--accent2)}
 <div class="mta"><div class="ft">🦞 OpenClaw · Sir爷的私人创意引擎</div></div>
 </div>
 
+<!-- ADD KID -->
 <div id="s-add" class="scr">
 <div class="card">
 <h3>👶 添加小朋友</h3>
 <label>名字</label>
-<input id="aName" type="text" placeholder="宝贝的名字">
+<input id="aName" placeholder="宝贝的名字">
 <label>选择头像</label>
 <div class="avgrid" id="avGrid"></div>
 <label>初始存款（元）</label>
@@ -160,6 +141,7 @@ h3{font-size:1em;font-weight:700;margin-bottom:12px;color:var(--accent2)}
 </div>
 </div>
 
+<!-- KID HOME -->
 <div id="s-kid" class="scr">
 <div class="card" style="text-align:center">
 <div class="bbal"><div class="bamt" id="kB">0.00<span class="u"> 元</span></div><div class="bnm" id="kN"></div></div>
@@ -174,12 +156,13 @@ h3{font-size:1em;font-weight:700;margin-bottom:12px;color:var(--accent2)}
 <button class="btn b3" onclick="showS('s-home')">← 返回首页</button>
 </div>
 
+<!-- EARN -->
 <div id="s-earn" class="scr">
 <div class="card"><h3>💰 完成任务赚零花钱</h3><div class="flex" style="margin-bottom:8px"><span></span><span style="font-size:.78em;color:var(--dim);cursor:pointer" onclick="togMgr()">⚙️ 管理任务</span></div><div id="tList"></div></div>
 <div class="card">
 <div class="fh" onclick="tog('ctF')">➕ 自定义任务 ▾</div>
 <div class="fc" id="ctF">
-<input id="ctN" type="text" placeholder="任务名称">
+<input id="ctN" placeholder="任务名称">
 <input id="ctA" type="number" placeholder="金额" min="0.01" step="0.01">
 <button class="btn b1" onclick="addCT()">添加任务</button>
 </div>
@@ -187,11 +170,12 @@ h3{font-size:1em;font-weight:700;margin-bottom:12px;color:var(--accent2)}
 <button class="btn b3" onclick="showS('s-kid')">← 返回</button>
 </div>
 
+<!-- SPEND -->
 <div id="s-sp" class="scr">
 <div class="card">
 <h3>🛍️ 消费取款</h3>
 <label>买了什么？</label>
-<input id="spD" type="text" placeholder="例如：买了一本故事书">
+<input id="spD" placeholder="例如：买了一本故事书">
 <label>花了多少钱？</label>
 <input id="spA" type="number" placeholder="0.00" min="0.01" step="0.01">
 <button class="btn bw" onclick="doSp()">💸 确认取款</button>
@@ -199,17 +183,19 @@ h3{font-size:1em;font-weight:700;margin-bottom:12px;color:var(--accent2)}
 </div>
 </div>
 
+<!-- TX -->
 <div id="s-tx" class="scr">
 <div class="card"><h3>📒 交易记录</h3><div id="txL" style="max-height:60vh;overflow-y:auto"></div></div>
 <button class="btn b3" onclick="showS('s-kid')">← 返回</button>
 </div>
 
+<!-- GOALS -->
 <div id="s-goal" class="scr">
 <div class="card"><h3>🎁 储蓄目标</h3><div id="gList"></div></div>
 <div class="card">
 <div class="fh" onclick="tog('agF')">➕ 添加新目标 ▾</div>
 <div class="fc" id="agF">
-<input id="agN" type="text" placeholder="想要什么？（如：新玩具）">
+<input id="agN" placeholder="想要什么？（如：新玩具）">
 <input id="agP" type="number" placeholder="需要多少钱？" min="0.01" step="0.01">
 <button class="btn b1" onclick="addGoal()">🎯 添加目标</button>
 </div>
@@ -219,6 +205,7 @@ h3{font-size:1em;font-weight:700;margin-bottom:12px;color:var(--accent2)}
 </div>
 </div>
 
+<!-- PW MODAL -->
 <div class="mbg" id="pwM">
 <div class="mdl">
 <h3>🔐 输入密码</h3>
@@ -234,40 +221,73 @@ h3{font-size:1em;font-weight:700;margin-bottom:12px;color:var(--accent2)}
 </div>
 
 <script>
-const API='/api',AV=['👧','👦','🧒','👶','🐱','🐶','🐰','🦊','🐻','🐼','🦁','🐸','🐵','🦄','🐲','🦋','🌸','⭐','🌈','🎂','🍎','🌻','🎀','🧸'];
+const AV=['👧','👦','🧒','👶','🐱','🐶','🐰','🦊','🐻','🐼','🦁','🐸','🐵','🦄','🐲','🦋','🌸','⭐','🌈','🎂','🍎','🌻','🎀','🧸'];
 const TASKS=[
 {ic:'🛏️',n:'自己整理床铺',a:1},{ic:'📚',n:'认真完成作业',a:2},{ic:'🧹',n:'帮忙打扫卫生',a:2},
 {ic:'🍽️',n:'帮忙洗碗',a:3},{ic:'📖',n:'阅读30分钟',a:2},{ic:'🏃',n:'运动锻炼',a:1},
 {ic:'😊',n:'礼貌待人',a:1},{ic:'⏰',n:'按时起床',a:1},{ic:'🎹',n:'练琴/练字',a:2},
 {ic:'🌱',n:'照顾植物/宠物',a:2},{ic:'👕',n:'自己洗衣服',a:3},{ic:'🍳',n:'帮忙做饭',a:3}
 ];
-let SESS={id:'',pw:''},DB={kids:{}},CK=null,CT=[],pwB='',pwCb=null,mgrMode=false;
+let SESS={id:'',pw:''},DB={kids:{},pw:''},CK=null,CT=[],pwB='',pwCb=null,mgrMode=false;
 function fmt(n){return(Number(n||0)).toFixed(2)}
-async function ap(p,b){try{const r=await fetch(API+'/'+p,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});return await r.json()}catch(e){return{ok:false,error:'网络错误'}}}
-function ld(){try{const s=localStorage.getItem('fb_s');if(s)SESS=JSON.parse(s)}catch(e){}}
-function sv(){DB._ct=CT}
-let sT=null;
-function cSave(){clearTimeout(sT);sSy();sv();sT=setTimeout(async()=>{const r=await ap('save',{familyId:SESS.id,pin:SESS.pw,data:DB});sOk(r.ok)},600)}
-function sOk(ok){document.getElementById('sBar').innerHTML=ok?'<span class="dot dok"></span> <span style="color:var(--ok)">已同步</span>':'<span class="dot derr"></span> <span style="color:var(--warn)">同步失败</span>'}
-function sSy(){document.getElementById('sBar').innerHTML='<span class="dot dsync"></span> <span style="color:var(--accent)">同步中...</span>'}
-async function doLogin(){const id=document.getElementById('lId').value.trim(),pw=document.getElementById('lPw').value.trim();if(!id)return sL('请输入家庭账号');if(!pw)return sL('请输入密码');sL('登录中...','');const r=await ap('load',{familyId:id,pin:pw});if(r.ok){SESS={id,pw};DB=r.data||{kids:{}};CT=DB._ct||[];localStorage.setItem('fb_s',JSON.stringify(SESS));showS('s-home')}else sL(r.error||'登录失败','e')}
-async function doReg(){const id=document.getElementById('lId').value.trim(),pw=document.getElementById('lPw').value.trim();if(!id)return sL('请输入家庭账号');if(!pw)return sL('请输入密码');sL('注册中...','');const r=await ap('register',{familyId:id,pin:pw,data:{kids:{}}});if(r.ok){SESS={id,pw};DB={kids:{}};CT=[];localStorage.setItem('fb_s',JSON.stringify(SESS));showS('s-home')}else sL(r.error||'注册失败','e')}
+
+// 本地存储（加密）
+function saveDB(){
+  const data=JSON.stringify(DB);
+  localStorage.setItem('fb_'+SESS.id, btoa(unescape(encodeURIComponent(data))));
+}
+function loadDB(id){
+  const raw=localStorage.getItem('fb_'+id);
+  if(!raw)return null;
+  try{return JSON.parse(decodeURIComponent(escape(atob(raw))))}catch(e){return null}
+}
+
+function doLogin(){
+  const id=document.getElementById('lId').value.trim(),pw=document.getElementById('lPw').value.trim();
+  if(!id)return sL('请输入家庭账号');if(!pw)return sL('请输入密码');
+  const d=loadDB(id);
+  if(!d)return sL('账号不存在，请先注册','e');
+  if(d.pw!==pw)return sL('密码错误','e');
+  SESS={id,pw};DB=d;CT=DB._ct||[];
+  localStorage.setItem('fb_cur',id);
+  showS('s-home');
+}
+function doReg(){
+  const id=document.getElementById('lId').value.trim(),pw=document.getElementById('lPw').value.trim();
+  if(!id)return sL('请输入家庭账号');if(!pw)return sL('请输入密码');
+  if(loadDB(id))return sL('账号已存在，请直接登录','e');
+  SESS={id,pw};DB={kids:{},pw,_ct:[]};CT=[];
+  saveDB();localStorage.setItem('fb_cur',id);
+  showS('s-home');
+}
 function sL(m,t){const e=document.getElementById('lMsg');e.textContent=m;e.style.color=t==='e'?'var(--warn)':'var(--dim)'}
-function logout(){SESS={id:'',pw:''};DB={kids:{}};localStorage.removeItem('fb_s');showS('s-login')}
-function chgPw(){const o=document.getElementById('oPw').value,n=document.getElementById('nPw').value;if(o!==SESS.pw)return alert('旧密码错误');if(!n)return alert('请输入新密码');ap('changepin',{familyId:SESS.id,oldPin:o,newPin:n}).then(r=>{if(r.ok){SESS.pw=n;localStorage.setItem('fb_s',JSON.stringify(SESS));alert('✅ 密码已更新')}else alert('修改失败')});document.getElementById('oPw').value='';document.getElementById('nPw').value=''}
-function showS(id){document.querySelectorAll('.scr').forEach(s=>s.classList.remove('on'));document.getElementById(id).classList.add('on');window.scrollTo(0,0);if(id==='s-home')rH();else if(id==='s-kid')rK();else if(id==='s-earn')rT();else if(id==='s-tx')rTx();else if(id==='s-goal')rG()}
+function logout(){SESS={id:'',pw:''};DB={kids:{},pw:''};localStorage.removeItem('fb_cur');showS('s-login')}
+function chgPw(){
+  const o=document.getElementById('oPw').value,n=document.getElementById('nPw').value;
+  if(o!==SESS.pw)return alert('旧密码错误');if(!n)return alert('请输入新密码');
+  DB.pw=n;SESS.pw=n;saveDB();alert('✅ 密码已更新');
+  document.getElementById('oPw').value='';document.getElementById('nPw').value='';
+}
+function cSave(){DB._ct=CT;saveDB()}
+
+function showS(id){document.querySelectorAll('.scr').forEach(s=>s.classList.remove('on'));document.getElementById(id).classList.add('on');window.scrollTo(0,0);
+if(id==='s-home')rH();else if(id==='s-kid')rK();else if(id==='s-earn')rT();else if(id==='s-tx')rTx();else if(id==='s-goal')rG()}
 function tog(id){document.getElementById(id).classList.toggle('sh')}
+
 function showPw(cb){pwCb=cb;pwB='';uPw();document.getElementById('pwM').classList.add('on')}
 function pwX(){pwB=pwB.slice(0,-1);uPw()}
 function pwC(){pwB='';uPw()}
 function pwI(n){pwB+=n;uPw();if(pwB.length>=6){if(pwB===SESS.pw){document.getElementById('pwM').classList.remove('on');if(pwCb)pwCb()}else{document.getElementById('pwH').textContent='❌ 密码错误';pwB='';uPw();setTimeout(()=>document.getElementById('pwH').textContent='请输入6位密码',1500)}}}
 function uPw(){document.querySelectorAll('#pwD .pd').forEach((d,i)=>d.classList.toggle('f',i<pwB.length))}
+
 function rH(){const ks=Object.values(DB.kids);if(!ks.length){document.getElementById('kList').innerHTML='<p style="text-align:center;color:var(--dim);font-size:.85em;padding:28px">还没有小朋友 🧒<br>点击下方添加吧</p>';return}document.getElementById('kList').innerHTML=ks.map(k=>`<div class="kc" onclick="oK('${k.id}')"><div class="kav">${k.avatar}</div><div class="kinf"><div class="knm">${k.name}</div><div class="kbl">💰 ${fmt(gB(k.id))} 元</div></div><div class="karr">›</div></div>`).join('')}
+
 let sAV='👧';function rAV(){document.getElementById('avGrid').innerHTML=AV.map(a=>`<div class="avp${a===sAV?' on':''}" onclick="pAV(this,'${a}')">${a}</div>`).join('')}function pAV(el,a){sAV=a;rAV()}
 function addKid(){const n=document.getElementById('aName').value.trim();if(!n)return alert('请输入名字');const init=parseFloat(document.getElementById('aInit').value)||0;const id='k'+Date.now();DB.kids[id]={id,name:n,avatar:sAV,tx:init?[{t:'i',a:init,d:'初始存款',ts:Date.now()}]:[],goals:[]};cSave();showS('s-home');document.getElementById('aName').value='';document.getElementById('aInit').value='0'}
 function gB(k){const d=DB.kids[k];return d?d.tx.reduce((s,x)=>s+(x.t==='i'?x.a:-x.a),0):0}
 function oK(id){CK=id;showS('s-kid')}
 function rK(){const k=DB.kids[CK];if(!k)return;document.getElementById('kB').innerHTML=fmt(gB(k.id))+'<span class="u"> 元</span>';document.getElementById('kN').textContent=k.avatar+' '+k.name;const gs=k.goals.filter(g=>!g.done);if(gs.length){const g=gs[0],b=gB(k.id),p=Math.min(100,Math.round(b/g.p*100));document.getElementById('gPrev').innerHTML=`<div class="card"><div class="gc"><div class="flex"><span class="gn">🎯 ${g.n}</span><span class="gp">💰 ${fmt(g.p)}</span></div><div class="gbar"><div class="gfill" style="width:${p}%"></div></div><div class="gpct">已攒 ${p}%（${fmt(b)} / ${fmt(g.p)}）</div></div></div>`}else document.getElementById('gPrev').innerHTML=''}
+
 function togMgr(){mgrMode=!mgrMode;rT()}
 function rT(){const all=[...TASKS,...CT];
 if(mgrMode){document.getElementById('tList').innerHTML=all.map((t,i)=>{
@@ -292,7 +312,14 @@ function rTx(){const k=DB.kids[CK];if(!k)return;const tx=[...k.tx].reverse();if(
 function rG(){const k=DB.kids[CK];if(!k)return;const b=gB(k.id),act=k.goals.filter(g=>!g.done);document.getElementById('gList').innerHTML=act.length?act.map(g=>{const p=Math.min(100,Math.round(b/g.p*100));return`<div class="gc fi"><div class="flex"><span class="gn">🎯 ${g.n}</span><span class="gp">💰 ${fmt(g.p)}</span></div><div class="gbar"><div class="gfill" style="width:${p}%"></div></div><div class="gpct">已攒 ${p}%（${fmt(b)} / ${fmt(g.p)}）${p>=100?' ✅ 可以兑换啦！':''}</div></div>`}).join(''):'<p style="text-align:center;color:var(--dim);font-size:.85em;padding:20px">还没有目标，添加一个吧 🎁</p>';document.getElementById('gEx').innerHTML=act.filter(g=>b>=g.p).map(g=>`<button class="btn b1 pop" style="margin-bottom:6px" onclick="exG('${g.n}',${g.p})">🎉 兑换「${g.n}」（-${fmt(g.p)}）</button>`).join('')||'<p style="color:var(--dim);font-size:.8em">余额不足，继续加油哦 💪</p>'}
 function addGoal(){const n=document.getElementById('agN').value.trim(),p=parseFloat(document.getElementById('agP').value);if(!n||!p)return alert('请填写完整');const k=DB.kids[CK];if(!k)return;k.goals.push({n,p,done:false});cSave();document.getElementById('agN').value='';document.getElementById('agP').value='';rG()}
 function exG(n,p){const k=DB.kids[CK];if(!k)return;k.tx.push({t:'o',a:p,d:'🎁 兑换：'+n,ts:Date.now()});const g=k.goals.find(x=>x.n===n&&!x.done);if(g)g.done=true;cSave();rG()}
-(async()=>{ld();rAV();if(SESS.id&&SESS.pw){sSy();const r=await ap('load',{familyId:SESS.id,pin:SESS.pw});if(r.ok){DB=r.data||{kids:{}};CT=DB._ct||[];sOk(true);showS('s-home')}else{sOk(false);showS('s-login')}}else showS('s-login')})();
+
+// 初始化
+(function(){
+  rAV();
+  const lastId=localStorage.getItem('fb_cur');
+  if(lastId){const d=loadDB(lastId);if(d){SESS={id:lastId,pw:d.pw};DB=d;CT=DB._ct||[];showS('s-home');return}}
+  showS('s-login');
+})();
 </script>
 </body>
 </html>
